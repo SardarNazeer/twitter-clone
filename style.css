@@ -1,0 +1,68 @@
+:root{--bg:#0f1722;
+--card:#0b1220;
+--muted:#8892a6;
+--accent:#1da1f2;
+--glass: rgba(255,255,255,0.03);}
+
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+background:linear-gradient(180deg,#071021 0%, #07172a 100%);
+color:#e6eef6;
+min-height:100vh;
+}
+
+.topbar{
+display:flex;
+align-items:center;
+gap:16px;
+padding:12px 20px;
+border-bottom:1px solid rgba(255,255,255,0.03);
+background:rgba(0,0,0,0.2);
+position:sticky;
+top:0;
+z-index:10;
+}
+.topbar h1{margin:0;font-size:20px}
+.topbar input{margin-left:auto;background:var(--glass);border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:999px;color:var(--muted)}
+
+
+.container{
+display:grid;
+grid-template-columns:220px 1fr 300px;
+gap:20px;
+padding:20px;
+max-width:1100px;
+margin:24px auto;
+}
+.left nav ul{list-style:none;padding:0;margin:0}
+.left li{padding:10px 12px;border-radius:8px;color:var(--muted);cursor:pointer}
+.left li.active{background:rgba(255,255,255,0.03);color:var(--accent)}
+
+
+.feed{min-height:60vh}
+.card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+
+#tweetForm{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);margin-bottom:16px}
+#tweetText{width:100%;min-height:80px;background:transparent;border:none;color:inherit;font-size:15px;resize:none;outline:none}
+.actions{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.actions button{background:var(--accent);border:none;color:#051018;padding:8px 14px;border-radius:20px;cursor:pointer}
+#charCount{color:var(--muted);font-size:13px}
+
+
+.tweet{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:10px;margin-bottom:10px;border:1px solid rgba(255,255,255,0.02);display:flex;gap:12px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#6ee7b7,#3b82f6);display:flex;align-items:center;justify-content:center;font-weight:700;color:#042026}
+.tweet-body{flex:1}
+.tweet-meta{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:13px;margin-bottom:6px}
+.tweet-text{white-space:pre-wrap;font-size:15px}
+.tweet-actions{display:flex;gap:12px;margin-top:8px;color:var(--muted);font-size:14px}
+.tweet-actions button{background:none;border:none;color:inherit;cursor:pointer}
+
+
+@media (max-width:900px){
+.container{grid-template-columns:1fr; padding:12px}
+.right{display:none}
+.left{display:none}
+}

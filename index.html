@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mini Twitter Clone</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+<h1>MiniTwitter</h1>
+<input id="search" type="search" placeholder="Search tweets..." />
+</header>
+
+
+<main class="container">
+<aside class="left">
+<nav>
+<ul>
+<li class="active">Home</li>
+<li>Explore</li>
+<li>Notifications</li>
+<li>Messages</li>
+</ul>
+</nav>
+</aside>
+
+
+<section class="feed">
+<form id="tweetForm">
+<textarea id="tweetText" maxlength="280" placeholder="What's happening?"></textarea>
+<div class="actions">
+<span id="charCount">280</span>
+<button type="submit">Tweet</button>
+</div>
+</form>
+
+
+<div id="tweets"></div>
+</section>
+
+
+<aside class="right">
+<div class="card">
+<h3>Trends for you</h3>
+<ul>
+<li>#WebDev</li>
+<li>#JavaScript</li>
+<li>#CSS</li>
+</ul>
+</div>
+</aside>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
